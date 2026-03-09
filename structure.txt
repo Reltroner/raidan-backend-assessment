@@ -1,0 +1,16 @@
+﻿.dockerignore
+.env.example
+docker-compose.yml
+mock-server/app.py
+mock-server/data/customers.json
+mock-server/data/generate_customers.py
+mock-server/Dockerfile
+mock-server/requirements.txt
+pipeline-service/database.py
+pipeline-service/Dockerfile
+pipeline-service/main.py
+pipeline-service/models/customer.py
+pipeline-service/requirements.txt
+pipeline-service/services/ingestion.py
+README.md
+structure.txt
